@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 import { Check } from "lucide-react";
 import phoneMockup from "@/assets/phone-mockup.png";
 
@@ -38,8 +39,8 @@ const EventStreamingSection = () => {
               <Button variant="outline" size="sm" className="border-secondary text-secondary">
                 AI Beautify
               </Button>
-              <Button variant="default" size="sm">
-                Get Started
+              <Button variant="default" size="sm" asChild>
+                <Link to="/login">Get Started</Link>
               </Button>
             </div>
 

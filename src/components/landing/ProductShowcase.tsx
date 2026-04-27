@@ -11,7 +11,7 @@ const ProductShowcase = () => {
           <div className="rounded-2xl border border-primary/20 overflow-hidden bg-dark-section">
             <img
               src={heroMockup}
-              alt="PhotoFly app interface showing photo gallery on tablet and phone"
+              alt="nikofly app interface showing photo gallery on tablet and phone"
               className="w-full h-auto"
               loading="eager"
             />

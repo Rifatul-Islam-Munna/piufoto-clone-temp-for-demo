@@ -16,7 +16,7 @@ const footerLinks = {
     { label: "Contact", href: "#" },
   ],
   contact: [
-    { label: "support@photofly.app", href: "mailto:support@photofly.app" },
+    { label: "support@nikofly.app", href: "mailto:support@nikofly.app" },
     { label: "+1 (888) 123-4567", href: "tel:+18881234567" },
     { label: "San Francisco, CA", href: "#" },
   ],
@@ -39,9 +39,9 @@ const Footer = () => {
           <div>
             <a href="#" className="flex items-center gap-2 mb-4">
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <span className="text-white font-bold text-lg">P</span>
+                <span className="text-white font-bold text-lg">n</span>
               </div>
-              <span className="font-bold text-xl">PhotoFly</span>
+              <span className="font-bold text-xl">nikofly</span>
             </a>
             <p className="text-white/60 text-sm leading-relaxed mb-6">
               The event live streaming photos solution that lets photographers & guests enjoy photos instantly.
@@ -106,7 +106,7 @@ const Footer = () => {
         {/* Bottom Bar */}
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-white/40 text-sm">
-            © 2026 PhotoFly. All rights reserved.
+            &copy; 2026 nikofly. All rights reserved.
           </p>
           <div className="flex gap-6">
             <a href="#" className="text-white/40 text-sm hover:text-white transition-colors">

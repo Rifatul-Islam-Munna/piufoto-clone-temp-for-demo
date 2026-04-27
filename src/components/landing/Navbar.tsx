@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Menu, X, ChevronDown, Globe } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -23,9 +24,9 @@ const Navbar = () => {
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">P</span>
+              <span className="text-primary-foreground font-bold text-lg">n</span>
             </div>
-            <span className="font-bold text-xl text-foreground">PhotoFly</span>
+            <span className="font-bold text-xl text-foreground">nikofly</span>
           </a>
 
           {/* Desktop Menu */}
@@ -48,8 +49,8 @@ const Navbar = () => {
               EN
               <ChevronDown className="w-3 h-3" />
             </button>
-            <Button variant="default" size="default">
-              Get Started
+            <Button variant="default" size="default" asChild>
+              <Link to="/login">Login</Link>
             </Button>
           </div>
 
@@ -87,8 +88,10 @@ const Navbar = () => {
                 EN
                 <ChevronDown className="w-3 h-3" />
               </button>
-              <Button variant="default" className="flex-1">
-                Get Started
+              <Button variant="default" className="flex-1" asChild>
+                <Link to="/login" onClick={() => setIsOpen(false)}>
+                  Login
+                </Link>
               </Button>
             </div>
           </div>

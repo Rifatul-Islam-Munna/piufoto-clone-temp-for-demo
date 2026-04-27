@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 import { Cable, Wifi } from "lucide-react";
 import connectionDiagram from "@/assets/connection-diagram.png";
 
@@ -57,8 +58,8 @@ const ConnectionSection = () => {
 
         {/* CTA */}
         <div className="text-center">
-          <Button variant="default" size="lg">
-            Get Started
+          <Button variant="default" size="lg" asChild>
+            <Link to="/login">Get Started</Link>
           </Button>
         </div>
       </div>

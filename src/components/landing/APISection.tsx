@@ -17,7 +17,7 @@ const APISection = () => {
             API Integration for Every Company
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Seamlessly integrate PhotoFly into your existing workflow
+            Seamlessly integrate nikofly into your existing workflow
           </p>
         </div>
 
@@ -25,7 +25,7 @@ const APISection = () => {
           {/* Content */}
           <div className="bg-muted/50 rounded-2xl border border-border p-8">
             <h3 className="text-2xl font-bold text-foreground mb-6">
-              Integrate PhotoFly in your product or website with ease
+              Integrate nikofly in your product or website with ease
             </h3>
 
             <ul className="space-y-4">

@@ -18,7 +18,7 @@ const CaseStudySection = () => {
 
           {/* Testimonial */}
           <TestimonialCard
-            quote="PhotoFly transformed how we deliver wedding photos. Guests can now see and share their photos in real-time, creating an unforgettable experience. Our client satisfaction has never been higher."
+            quote="nikofly transformed how we deliver wedding photos. Guests can now see and share their photos in real-time, creating an unforgettable experience. Our client satisfaction has never been higher."
             name="Sarah Chen"
             title="Lead Photographer"
             company="Eternal Moments Photography"

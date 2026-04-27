@@ -6,7 +6,7 @@ const HeroSection = () => {
     <section className="gradient-hero pt-32 pb-20 px-6">
       <div className="container-custom text-center">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 animate-fade-in">
-          <span className="text-primary">PhotoFly</span>, Photos Can Fly
+          <span className="text-primary">nikofly</span>, Photos Can Fly
         </h1>
         
         <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 animate-fade-in" style={{ animationDelay: "0.1s" }}>

@@ -5,7 +5,7 @@ const newsItems = [
   {
     image: eventPhoto,
     date: "Jan 15, 2026",
-    title: "PhotoFly Launches AI-Powered Photo Selection Feature",
+    title: "nikofly Launches AI-Powered Photo Selection Feature",
     excerpt: "Our new AI technology automatically selects the best photos from your event, saving photographers hours of manual curation work.",
   },
   {
@@ -17,7 +17,7 @@ const newsItems = [
   {
     image: eventPhoto,
     date: "Dec 10, 2025",
-    title: "PhotoFly Partners with Major Camera Manufacturers",
+    title: "nikofly Partners with Major Camera Manufacturers",
     excerpt: "New partnerships enable seamless integration with Canon, Nikon, and Sony cameras for enhanced workflow efficiency.",
   },
 ];
@@ -31,7 +31,7 @@ const NewsroomSection = () => {
             Newsroom
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Stay updated with the latest from PhotoFly
+            Stay updated with the latest from nikofly
           </p>
         </div>
 
